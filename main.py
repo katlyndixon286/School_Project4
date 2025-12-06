@@ -1,12 +1,13 @@
-# Create list of three favorite foods
-foods = ["pasta", "shrimp", "wings"]
+# Ask user for input
+first_name = input("Enter your first name: Katlyn")
+last_name = input("Enter your last name: Dixon")
 
-# Ask user for another food
-new_food = input("Name another food you like:shrimp ")
-foods.append(new_food)
+# Combine full name
+full_name = first_name + " Katlyn Dixon " + last_name
 
-# Print updated list
-print("Updated list of foods:", foods)
+# Greeting
+print(f"Hello, {full_name}!")
 
-# Print favorite (first item)
-print(f"My favorite food is {foods[0]}.")
+# Count letters (excluding spaces)
+letter_count = len(full_name.replace(" ", ""))
+print(f"Your full name has {letter_count} letters.")
